@@ -1,16 +1,16 @@
 # Quant Edge Backtester
 
-Backtester strategi SMA crossover deterministik di Python dengan fokus pada anti-lookahead (`.shift(1)`) dan simulasi biaya transaksi (`commission_bps` & `slippage_bps`).
+Deterministic SMA crossover backtesting framework in Python focused on anti-lookahead execution (`.shift(1)`) and explicit transaction cost modeling (`commission_bps` and `slippage_bps`).
 
-## Struktur Proyek
+## Project Structure
 
 - `src/`: `data_loader.py`, `signals.py`, `engine.py`, `metrics.py`
-- `tests/`: unit test determinisme, anti-lookahead, biaya, dan metrik
-- `scripts/`: `sweep_sma.py` untuk perbandingan parameter dasar
+- `tests/`: unit tests for determinism, anti-lookahead behavior, transaction costs, and performance metrics
+- `scripts/`: `sweep_sma.py` for baseline parameter comparisons
 
-## Cara Menjalankan
+## How to Run
 
-Aktifkan `.venv` terlebih dahulu:
+Activate `.venv` first:
 
 ```powershell
 python -m pytest tests -v
